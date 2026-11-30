@@ -1461,3 +1461,12 @@ nav ul a[aria-current="page"] {
   min-height: 70vh;
 }
 
+.contact h2 .talk {
+  display: block;
+  margin-top: 0.35em;
+  font-weight: 800;
+}
+.contact h2 {
+  max-width: none;
+  font-size: clamp(2.2rem, 7.4vw, 7rem);
+}
